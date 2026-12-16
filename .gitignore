@@ -1,3 +1,5 @@
 settings.py
 .venv
 .idea
+__pycache__
+main_py.log
